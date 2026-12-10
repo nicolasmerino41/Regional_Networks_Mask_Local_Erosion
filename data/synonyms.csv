@@ -1,0 +1,26 @@
+dataset,guild,species,accepted,reason
+Garraf_HP,consumer,Anthrax_anthrax,Anthrax.anthrax,same name; underscore instead of space
+Garraf_HP,consumer,Chalcis_sp1,Chalcis.sp.1,same morphospecies; written without the dot
+Garraf_HP,consumer,Chrisis_ignita,Chrysis.ignita,misspelling of Chrysis
+Garraf_HP,consumer,Coelyoxis.echinata,Coelioxys_echinata,misspelling of Coelioxys
+Garraf_HP,consumer,Hedycridium,Hedycridium_sp1,genus-level label; the only Hedycridium morphospecies in the dataset
+Garraf_HP,consumer,Melittobia.sp.,Melittobia_sp1,"labels 'Melittobia sp.', 'Melittobia sp./sp1' and 'Melittobia_sp1' are equated in the file"
+Garraf_HP,consumer,Melittobia.sp..sp1,Melittobia_sp1,"labels 'Melittobia sp.', 'Melittobia sp./sp1' and 'Melittobia_sp1' are equated in the file"
+Garraf_HP,consumer,Miltogramma.spp..sp1,Miltogramma.spp.,"labels 'Miltogramma spp.', 'Miltogramma spp./sp1' and 'Miltogramma_sp1' are equated in the file"
+Garraf_HP,consumer,Miltogramma_sp1,Miltogramma.spp.,"labels 'Miltogramma spp.', 'Miltogramma spp./sp1' and 'Miltogramma_sp1' are equated in the file"
+Garraf_HP,consumer,Omalus_sp1,Omalus.sp.1,same morphospecies; written without the dot
+Garraf_HP,consumer,Sapyga_quinquepunctata,Sapyga.quinquepunctata,same name; underscore instead of space
+Garraf_HP,consumer,Trichodes.leucopsideus.,Trichodes_leucopsideus,same name; trailing space in the label
+Garraf_HP,resource,Auplopus carbonaria,Auplopus carbonarius,same species; ending variant (Auplopus carbonarius)
+Garraf_HP,resource,"Chelostoma edentulum ",Chelostoma edentulum,same name; trailing space in the label
+Garraf_HP,resource,Dipogon sp1,Dipogon sp.1,same morphospecies; written without the dot
+Garraf_HP,resource,Dipogon sp2,Dipogon sp.2,same morphospecies; written without the dot
+Garraf_HP,resource,Nitela_fallax,Nitela fallax,same name; underscore instead of space
+Garraf_HP,resource,Nitela sp1,Nitela sp.1,same morphospecies; written without the dot
+Garraf_HP,resource,Trypoxylon sp1,Trypoxylon sp.1,same morphospecies; written without the dot
+Olot,resource,Hy. Communis,Hy. communis,same name; capitalisation (Hylaeus communis in the INFO sheet)
+Olot,resource,Hy. Taenoliatus,Hy. taeniolatus,misspelling (Hylaeus taeniolatus in the INFO sheet)
+Olot,resource,Trypoxylon figulus (suma 2),Trypoxylon figulus,the INFO sheet maps 'Trypoxylon figulus (suma 2)' to Trypoxylon figulus
+Olot,resource,Trypoxylon figulus (suma2),Trypoxylon figulus,spacing variant of 'Trypoxylon figulus (suma 2)'
+Olot,resource,Trypoxylon figulus(suma2),Trypoxylon figulus,spacing variant of 'Trypoxylon figulus (suma 2)'
+Olot,resource,Trypoxylon spp (clav+min)(suma2),Trypoxylon spp (clavicerum+minus),abbreviation of 'Trypoxylon spp (clavicerum+minus)' (Trypoxylon spp.2 in the INFO sheet)

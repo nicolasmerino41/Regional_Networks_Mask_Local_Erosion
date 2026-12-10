@@ -1,0 +1,14 @@
+comparison,max_abs_difference,status
+s/r own fit: s,0.0,within 1.0e-9
+s/r own fit: r,0.0,within 1.0e-9
+s/r transfer: mean s of other nine,0.0,within 1.0e-9
+s/r transfer: mean r of other nine,0.0,within 1.0e-9
+s/r own-fit gap MAE (pp),1.1102230246251565e-14,within 1.0e-9
+s/r own-fit gap max error (pp),1.1102230246251565e-14,within 1.0e-9
+s/r transferred gap MAE (pp),2.2648549702353193e-14,within 1.0e-9
+s/r transferred gap max error (pp),1.687538997430238e-14,within 1.0e-9
+s/r transferred signed mean (pp),2.2648549702353193e-14,within 1.0e-9
+"estimated M (rounded, within [L, ΣC])",0.0,within 0
+relative M error of the M used (%),0.0,within 1.0e-9
+"common, estimated M: mean gap MAE (pp)",2.3092638912203256e-13,within 1.0e-6
+"common, observed M: mean gap MAE (pp)",3.1086244689504383e-13,within 1.0e-6

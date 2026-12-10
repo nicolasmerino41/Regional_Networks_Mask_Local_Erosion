@@ -1,0 +1,32 @@
+claim,value,source
+Single p: calibrated p,0.03-0.15,single_p
+Single p: predicted share of realised links at one site (%),74-90,single_p
+Observed share of realised links at one site (%),39-67,single_p
+Single p underestimates consistency (mean K/n),10/10,single_p
+Single p underestimates retention at every m > 0,10/10,single_p
+Single p: mean gap error (pp),10.13,single_p
+Beta-binomial: higher likelihood than one p,10/10,pair_variable
+Two-class: higher likelihood than one p,10/10,pair_variable
+Singleton + geometric: lower AIC than geometric (exponential on 1..N),10/10,support_families
+Beta-binomial: lower gap error than one p,10/10,pair_variable
+Two-class: lower gap error than one p,9/10,pair_variable
+"Gap error, ML one p / beta-binomial / two-class (pp)",7.19 / 3.86 / 5.17,pair_variable
+s/r own fit: mean gap error (pp),0.57,singleton_geometric_errors
+s/r own fit: gap error range (pp),0.05-1.22,singleton_geometric_errors
+s,0.39-0.67,singleton_geometric_fits
+r,0.61-0.84,singleton_geometric_fits
+Datasets with no compatible family,Garraf_PP2,support_families
+Datasets compatible per family,Power law: 8; Truncated power law: 8; Log-normal: 7; Exponential: 0; Singleton + geometric: 4,support_families
+Transfer: mean gap error (pp),3.37,singleton_geometric_errors
+Transfer: gap error range (pp),1.42-5.49,singleton_geometric_errors
+Transfer: error increased,10/10,singleton_geometric_errors
+Transfer: largest error at any m (pp),10.6,singleton_geometric_errors
+Transfer: gap over / underestimated,5 / 5,singleton_geometric_errors
+"Two-class, observed M: mean gap error (pp)",1.64,total_support
+"Common, observed M: mean gap error (pp)",2.69,total_support
+"Two-class, observed M: total variation (%)",5-19,total_support
+Two-class beats common given observed M,10/10,total_support
+Estimated M: mean absolute error (%),31.1,total_support
+Estimated M: largest absolute error (%),98.0,total_support
+"Two-class, estimated M: mean gap error (pp)",5.43,total_support
+"Common, estimated M: mean gap error (pp)",5.70,total_support

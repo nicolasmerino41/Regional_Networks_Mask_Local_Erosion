@@ -1,0 +1,17 @@
+step,seconds
+analysis/00_standardise.jl,26.8
+analysis/01_networks.jl,16.9
+analysis/02_retention.jl,20.6
+analysis/03_skewness.jl,18.1
+analysis/04_known_link_null.jl,59.6
+analysis/05_removal_orders.jl,7.5
+analysis/06_species_level.jl,27.4
+analysis/07_degree_distributions.jl,60.6
+analysis/08_reported_numbers.jl,12.5
+analysis/appendix1/01_single_p.jl,12.7
+analysis/appendix1/02_pair_variable.jl,18.0
+analysis/appendix1/03_singleton_geometric.jl,10.3
+analysis/appendix1/04_total_support.jl,80.5
+analysis/appendix1/05_support_families.jl,20.3
+analysis/appendix1/06_reported_numbers.jl,10.2
+figures/build_figures.jl,71.6

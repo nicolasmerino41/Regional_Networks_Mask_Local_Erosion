@@ -1,0 +1,27 @@
+statement,value,as_text,source
+"Mean regional–local gap, smallest dataset (pp)",9.043093892145523,9.0,retention/gaps.csv
+"Mean regional–local gap, largest dataset (pp)",18.655347458685505,18.7,retention/gaps.csv
+Datasets where co-occurrence is more skewed than occupancy,9.0,9,skewness/skewness.csv
+Datasets where local support is more skewed than co-occurrence,8.0,8,skewness/skewness.csv
+Datasets where skewness increases at both steps,7.0,7,skewness/skewness.csv
+"Singleton excess over null mean, average (pp)",9.474366043257913,9.5,known_link_null/summary.csv
+"Singleton excess over null mean, minimum (pp)",3.6651076923075294,3.7,known_link_null/summary.csv
+"Singleton excess over null mean, maximum (pp)",18.49799999999999,18.5,known_link_null/summary.csv
+Datasets with empirical gap below the null 95% interval,10.0,10,known_link_null/summary.csv
+"Gap deficit below null mean, average (pp)",2.6899236244967946,2.7,known_link_null/summary.csv
+"Gap deficit below null mean, minimum (pp)",1.0942471516213832,1.1,known_link_null/summary.csv
+"Gap deficit below null mean, maximum (pp)",5.681131163698781,5.7,known_link_null/summary.csv
+Datasets with Gini of K above the null 95% interval,10.0,10,known_link_null/summary.csv
+"Gini of K above null mean, average",0.061397472696452016,0.061,known_link_null/summary.csv
+Datasets with top-10% support share above the null 95% interval,10.0,10,known_link_null/summary.csv
+"Top-10% support share above null mean, average (pp)",8.44806367661364,8.4,known_link_null/summary.csv
+Datasets keeping their initial family at 40% removal,9.0,9,degree/selected.csv
+Datasets keeping their initial family at 80% removal,3.0,3,degree/selected.csv
+Generalists still connected at 80% removal (%),93.1463048552754,93,species/groups.csv
+Specialists still connected at 80% removal (%),47.64835162348707,48,species/groups.csv
+Connected species currently specialists at 0% removal (%),78.46167981838119,78,species/composition.csv
+Connected species currently specialists at 80% removal (%),73.72032516351277,74,species/composition.csv
+Former generalists among current specialists at 40% removal (%),5.384582829548727,5,species/composition.csv
+Former generalists among current specialists at 80% removal (%),16.803587918241597,17,species/composition.csv
+"Former generalists among specialists at 80%, lowest dataset (%)",10.010162118494229,10,species/composition.csv
+"Former generalists among specialists at 80%, highest dataset (%)",26.821618366605588,27,species/composition.csv

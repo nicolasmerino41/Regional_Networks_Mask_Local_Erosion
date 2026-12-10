@@ -1,0 +1,554 @@
+dataset,site,site_original
+Quercus,1,1
+Quercus,1405,1405
+Quercus,1491,1491
+Quercus,1616,1616
+Quercus,1628,1628
+Quercus,1648,1648
+Quercus,1798,1798
+Quercus,200,200
+Quercus,536,536
+Quercus,649,649
+Quercus,654,654
+Quercus,690,690
+Quercus,714,714
+Quercus,726,726
+Quercus,728,728
+Quercus,729,729
+Quercus,751,751
+Quercus,865,865
+Quercus,879,879
+Quercus,885,885
+Quercus,888,888
+Quercus,992,992
+Nahuel,1,vaz_ag_matr_f.txt
+Nahuel,2,vaz_cl_matr_f.txt
+Nahuel,3,vaz_ll_matr_f.txt
+Nahuel,4,vaz_mh_matr_f.txt
+Nahuel,5,vaz_mnh_matr_f.txt
+Nahuel,6,vaz_qh_matr_f.txt
+Nahuel,7,vaz_qnh_matr_f.txt
+Nahuel,8,vaz_s_matr_f.txt
+Salix_Galpar,Albulapaß nr. Paßhöhe,Albulapaß nr. Paßhöhe
+Salix_Galpar,Aldino,Aldino
+Salix_Galpar,Alta,Alta
+Salix_Galpar,"Alta, Baeskades","Alta, Baeskades"
+Salix_Galpar,Altenkrempe,Altenkrempe
+Salix_Galpar,"Altenstadt, Höchst","Altenstadt, Höchst"
+Salix_Galpar,"Altenstadt, Nidder","Altenstadt, Nidder"
+Salix_Galpar,Andelshofen,Andelshofen
+Salix_Galpar,Annaberg,Annaberg
+Salix_Galpar,"Annaberg, Tennengau","Annaberg, Tennengau"
+Salix_Galpar,Arbesbach I,Arbesbach I
+Salix_Galpar,Arbesbach II,Arbesbach II
+Salix_Galpar,Arbesbach III,Arbesbach III
+Salix_Galpar,Arolla,Arolla
+Salix_Galpar,Bad Aussee,Bad Aussee
+Salix_Galpar,Bad Ischl,Bad Ischl
+Salix_Galpar,Bardu,Bardu
+Salix_Galpar,Berkak,Berkak
+Salix_Galpar,Binntal nr. Fiesch,Binntal nr. Fiesch
+Salix_Galpar,Blavand,Blavand
+Salix_Galpar,Bletterbachschlucht nr.Aldino,Bletterbachschlucht nr.Aldino
+Salix_Galpar,"Bodman, Stockenloch","Bodman, Stockenloch"
+Salix_Galpar,Borkum,Borkum
+Salix_Galpar,"Born, Darß","Born, Darß"
+Salix_Galpar,Brandbu,Brandbu
+Salix_Galpar,Dabrowka nr. Mikolaiken,Dabrowka nr. Mikolaiken
+Salix_Galpar,"Dachsteingebirge, Hoferalm b. Filzmos","Dachsteingebirge, Hoferalm b. Filzmos"
+Salix_Galpar,"Dachsteinstraße, Ramsau","Dachsteinstraße, Ramsau"
+Salix_Galpar,"Defereggental, Erlsbach","Defereggental, Erlsbach"
+Salix_Galpar,"Defereggental, Oberhausalpe","Defereggental, Oberhausalpe"
+Salix_Galpar,"Defereggental, St. Jakob, Trojer Alm","Defereggental, St. Jakob, Trojer Alm"
+Salix_Galpar,"Defereggental, Stalleralm","Defereggental, Stalleralm"
+Salix_Galpar,Dettingen,Dettingen
+Salix_Galpar,Dovrefjell,Dovrefjell
+Salix_Galpar,"Dovrefjell, Grönbakken","Dovrefjell, Grönbakken"
+Salix_Galpar,Eberswalde,Eberswalde
+Salix_Galpar,Eigeltingen,Eigeltingen
+Salix_Galpar,Etzen,Etzen
+Salix_Galpar,"F. Corogiu, Tortoli","F. Corogiu, Tortoli"
+Salix_Galpar,Falzthurn-Alm,Falzthurn-Alm
+Salix_Galpar,Fauske,Fauske
+Salix_Galpar,Fluela-Paß,Fluela-Paß
+Salix_Galpar,"Folldal, Dahlholen","Folldal, Dahlholen"
+Salix_Galpar,"Frankfurt, Riedwiese","Frankfurt, Riedwiese"
+Salix_Galpar,"Frankfurt, Uni-Campus","Frankfurt, Uni-Campus"
+Salix_Galpar,"Garguluobbal, Karasjok","Garguluobbal, Karasjok"
+Salix_Galpar,"Gebhardsweiler, Mühlhofen","Gebhardsweiler, Mühlhofen"
+Salix_Galpar,Gedern,Gedern
+Salix_Galpar,Geilo,Geilo
+Salix_Galpar,Gern-Alm,Gern-Alm
+Salix_Galpar,"Gießen, Staufenberger Forst","Gießen, Staufenberger Forst"
+Salix_Galpar,Grafenschlag,Grafenschlag
+Salix_Galpar,Gramai-Alm,Gramai-Alm
+Salix_Galpar,Grane,Grane
+Salix_Galpar,Griesheim bei Darmstadt,Griesheim bei Darmstadt
+Salix_Galpar,Grietherbusch / Dornick,Grietherbusch / Dornick
+Salix_Galpar,"Grimselpaß, Grimselsee","Grimselpaß, Grimselsee"
+Salix_Galpar,"Grimselpaß, Räterichsbodensee","Grimselpaß, Räterichsbodensee"
+Salix_Galpar,Grong,Grong
+Salix_Galpar,Großgerungs,Großgerungs
+Salix_Galpar,Halltal,Halltal
+Salix_Galpar,Hammer,Hammer
+Salix_Galpar,Hartheim,Hartheim
+Salix_Galpar,"Hauge, S.-Varanger","Hauge, S.-Varanger"
+Salix_Galpar,Haugsdalen,Haugsdalen
+Salix_Galpar,Hegne nr. Allensbach,Hegne nr. Allensbach
+Salix_Galpar,Hegra,Hegra
+Salix_Galpar,Heimhulhatten,Heimhulhatten
+Salix_Galpar,Hennestrand,Hennestrand
+Salix_Galpar,Herbertshausen,Herbertshausen
+Salix_Galpar,"Hohe Tauern, Kals","Hohe Tauern, Kals"
+Salix_Galpar,Honau,Honau
+Salix_Galpar,Hordalia nr. Röldal,Hordalia nr. Röldal
+Salix_Galpar,Horn / Bodensee / Gnadensee,Horn / Bodensee / Gnadensee
+Salix_Galpar,Hospental,Hospental
+Salix_Galpar,Howacht 1,Howacht 1
+Salix_Galpar,Howacht 3,Howacht 3
+Salix_Galpar,Ifjordfjellet / Gilojokka,Ifjordfjellet / Gilojokka
+Salix_Galpar,Ifjordfjellet II,Ifjordfjellet II
+Salix_Galpar,Jechtingen,Jechtingen
+Salix_Galpar,Jostedalen,Jostedalen
+Salix_Galpar,"Jotunheimen, Breiseterdalen","Jotunheimen, Breiseterdalen"
+Salix_Galpar,"Jotunheimen, Krossbu","Jotunheimen, Krossbu"
+Salix_Galpar,Julierpaß bei Bivio,Julierpaß bei Bivio
+Salix_Galpar,Juppa,Juppa
+Salix_Galpar,Jurbarkas,Jurbarkas
+Salix_Galpar,Kafjordbotn,Kafjordbotn
+Salix_Galpar,Karasjok,Karasjok
+Salix_Galpar,Karben,Karben
+Salix_Galpar,Katinger Watt,Katinger Watt
+Salix_Galpar,Kattenhorn nr. Wangen / Bodensee /Untersee,Kattenhorn nr. Wangen / Bodensee /Untersee
+Salix_Galpar,Ketsch,Ketsch
+Salix_Galpar,Kiduliai nr. Jurbarkas,Kiduliai nr. Jurbarkas
+Salix_Galpar,"Kiel, Dietrichsdorf","Kiel, Dietrichsdorf"
+Salix_Galpar,"Kiel, Langsee","Kiel, Langsee"
+Salix_Galpar,Kilianstätten,Kilianstätten
+Salix_Galpar,Kilpisjärvi,Kilpisjärvi
+Salix_Galpar,Kirkenes,Kirkenes
+Salix_Galpar,"Kirkenes, Flugplatz","Kirkenes, Flugplatz"
+Salix_Galpar,Kjölen nr. Halden,Kjölen nr. Halden
+Salix_Galpar,"Klausdorf, Schwentine","Klausdorf, Schwentine"
+Salix_Galpar,Korgfjellet,Korgfjellet
+Salix_Galpar,Kruklanki,Kruklanki
+Salix_Galpar,"Kvaenangen, Gildetun","Kvaenangen, Gildetun"
+Salix_Galpar,Kvaenangsbotn,Kvaenangsbotn
+Salix_Galpar,"Kvalsund, Breidalsfjell","Kvalsund, Breidalsfjell"
+Salix_Galpar,Kvamskogen,Kvamskogen
+Salix_Galpar,"Kühkopf, Mordhecke I","Kühkopf, Mordhecke I"
+Salix_Galpar,"Kühkopf, Mordhecke II","Kühkopf, Mordhecke II"
+Salix_Galpar,"Kühkopf, Mordhecke III","Kühkopf, Mordhecke III"
+Salix_Galpar,La Massane,La Massane
+Salix_Galpar,Lago di Lei,Lago di Lei
+Salix_Galpar,Lakselv / Stabursnes,Lakselv / Stabursnes
+Salix_Galpar,Langen-Bergheim,Langen-Bergheim
+Salix_Galpar,Lapphaugen bei Bardu,Lapphaugen bei Bardu
+Salix_Galpar,Lavangsdalen,Lavangsdalen
+Salix_Galpar,Leira nr. Trondheim,Leira nr. Trondheim
+Salix_Galpar,Leitenberg,Leitenberg
+Salix_Galpar,Les Hauderes,Les Hauderes
+Salix_Galpar,Leukerbad,Leukerbad
+Salix_Galpar,"Limeshain, Rommelhausen","Limeshain, Rommelhausen"
+Salix_Galpar,"Lofot, Austvagoya, Delp","Lofot, Austvagoya, Delp"
+Salix_Galpar,"Lofot, Austvagoya, Moksnes","Lofot, Austvagoya, Moksnes"
+Salix_Galpar,"Lofot, Austvagoya, Morfjord","Lofot, Austvagoya, Morfjord"
+Salix_Galpar,"Lofot, Austvagoya, Rörvika","Lofot, Austvagoya, Rörvika"
+Salix_Galpar,"Lofot, Flakstad, Flakstad","Lofot, Flakstad, Flakstad"
+Salix_Galpar,"Lofot, Grunnfjord","Lofot, Grunnfjord"
+Salix_Galpar,"Lofot, Hadselsand","Lofot, Hadselsand"
+Salix_Galpar,"Lofot, Laubstad","Lofot, Laubstad"
+Salix_Galpar,"Lofot, Laukvik","Lofot, Laukvik"
+Salix_Galpar,"Lofot, Sandsletta","Lofot, Sandsletta"
+Salix_Galpar,"Lofot, Vestvagoy, Torvdalen","Lofot, Vestvagoy, Torvdalen"
+Salix_Galpar,"Lusterfjord, Höyheimsvik","Lusterfjord, Höyheimsvik"
+Salix_Galpar,Luxembourg,Luxembourg
+Salix_Galpar,Mahndorf,Mahndorf
+Salix_Galpar,Malm,Malm
+Salix_Galpar,Maltatal I,Maltatal I
+Salix_Galpar,Maltatal II,Maltatal II
+Salix_Galpar,Markelfingen,Markelfingen
+Salix_Galpar,Markelfingen / Schlafbach,Markelfingen / Schlafbach
+Salix_Galpar,Marköbel,Marköbel
+Salix_Galpar,"Mattertal, Täsch","Mattertal, Täsch"
+Salix_Galpar,"Meldal, Resvatnet","Meldal, Resvatnet"
+Salix_Galpar,Mellum,Mellum
+Salix_Galpar,"Misvaerfjorden, Misvaer","Misvaerfjorden, Misvaer"
+Salix_Galpar,Modrus,Modrus
+Salix_Galpar,Montespluga,Montespluga
+Salix_Galpar,Moorburg,Moorburg
+Salix_Galpar,Mt. Altissimo di Nago,Mt. Altissimo di Nago
+Salix_Galpar,"Murtal, Muhr","Murtal, Muhr"
+Salix_Galpar,"Murtal, Muhr, Kraftwerk","Murtal, Muhr, Kraftwerk"
+Salix_Galpar,Möggingen,Möggingen
+Salix_Galpar,"Mörfelden, Baggersee","Mörfelden, Baggersee"
+Salix_Galpar,"Mühlhofen, Alseweiher","Mühlhofen, Alseweiher"
+Salix_Galpar,"N.-Varanger, Reppen","N.-Varanger, Reppen"
+Salix_Galpar,"N.-Varanger, Sandfjord","N.-Varanger, Sandfjord"
+Salix_Galpar,"N.-Varanger, Sandfjord, Fjell","N.-Varanger, Sandfjord, Fjell"
+Salix_Galpar,"N.-Varanger, Tanabru","N.-Varanger, Tanabru"
+Salix_Galpar,"Namsskogan, Mellingsmoen","Namsskogan, Mellingsmoen"
+Salix_Galpar,Narewa,Narewa
+Salix_Galpar,"Narvik, Björnfjell","Narvik, Björnfjell"
+Salix_Galpar,Neiden,Neiden
+Salix_Galpar,Nemirseta nr. Palanga,Nemirseta nr. Palanga
+Salix_Galpar,"Neringa, Juodkrante","Neringa, Juodkrante"
+Salix_Galpar,"Neuwilen, Bommer Weiher","Neuwilen, Bommer Weiher"
+Salix_Galpar,Nidderau-Heldenbergen,Nidderau-Heldenbergen
+Salix_Galpar,Nigardsbreen nr. Gaupne,Nigardsbreen nr. Gaupne
+Salix_Galpar,Norderney,Norderney
+Salix_Galpar,Nordfjorden,Nordfjorden
+Salix_Galpar,"Nufenenpaß, Aegtnental","Nufenenpaß, Aegtnental"
+Salix_Galpar,"Nufenenpaß, E-Werk","Nufenenpaß, E-Werk"
+Salix_Galpar,"Nufenenpaß, Paßhöhe I","Nufenenpaß, Paßhöhe I"
+Salix_Galpar,"Nufenenpaß, Paßhöhe II","Nufenenpaß, Paßhöhe II"
+Salix_Galpar,"Nufenenpaß, Val de Bedretto I","Nufenenpaß, Val de Bedretto I"
+Salix_Galpar,"Nufenenpaß, Val de Bedretto II","Nufenenpaß, Val de Bedretto II"
+Salix_Galpar,Nymindegab,Nymindegab
+Salix_Galpar,"Obergoms, Gletsch","Obergoms, Gletsch"
+Salix_Galpar,"Obergoms, Obergesteln","Obergoms, Obergesteln"
+Salix_Galpar,"Obergoms, Oberwald","Obergoms, Oberwald"
+Salix_Galpar,"Obergoms, Reckingen","Obergoms, Reckingen"
+Salix_Galpar,Obertauern I,Obertauern I
+Salix_Galpar,Obertauern II,Obertauern II
+Salix_Galpar,Obertauern III,Obertauern III
+Salix_Galpar,Olderfjord / Hatter,Olderfjord / Hatter
+Salix_Galpar,Olperer,Olperer
+Salix_Galpar,Oppdal,Oppdal
+Salix_Galpar,Ortenberg I,Ortenberg I
+Salix_Galpar,Ortenberg II,Ortenberg II
+Salix_Galpar,Ortenberg III,Ortenberg III
+Salix_Galpar,Palanga,Palanga
+Salix_Galpar,"Paso del Maniva, Dosso Alto","Paso del Maniva, Dosso Alto"
+Salix_Galpar,Paso del Tonale,Paso del Tonale
+Salix_Galpar,"Paso di Gavia, Pezzo","Paso di Gavia, Pezzo"
+Salix_Galpar,Passo di Mendola nr. Kaltern,Passo di Mendola nr. Kaltern
+Salix_Galpar,Peer Gynt veien I,Peer Gynt veien I
+Salix_Galpar,Peer Gynt veien II,Peer Gynt veien II
+Salix_Galpar,Peer Gynt veien III,Peer Gynt veien III
+Salix_Galpar,"Peer Gynt veien, Gala","Peer Gynt veien, Gala"
+Salix_Galpar,"Peer Gynt veien, Hattal","Peer Gynt veien, Hattal"
+Salix_Galpar,"Pitztal, Nähe Mittelberg","Pitztal, Nähe Mittelberg"
+Salix_Galpar,Planneralm I,Planneralm I
+Salix_Galpar,Planneralm II,Planneralm II
+Salix_Galpar,Plauer See,Plauer See
+Salix_Galpar,Polarkreis I,Polarkreis I
+Salix_Galpar,Polarkreis II,Polarkreis II
+Salix_Galpar,Polarkreis III,Polarkreis III
+Salix_Galpar,Polarkreis IV,Polarkreis IV
+Salix_Galpar,"Polarkreis, Krokstrand","Polarkreis, Krokstrand"
+Salix_Galpar,Preber See bei Tamsweg,Preber See bei Tamsweg
+Salix_Galpar,"Preetz, Postsee","Preetz, Postsee"
+Salix_Galpar,Pretrobruck,Pretrobruck
+Salix_Galpar,Purath nr. Arbesbach,Purath nr. Arbesbach
+Salix_Galpar,"Radolfzell, Markelfingen, Hornhalde","Radolfzell, Markelfingen, Hornhalde"
+Salix_Galpar,"Radolfzell, Mettnau","Radolfzell, Mettnau"
+Salix_Galpar,"Radolfzell, Mindelsee","Radolfzell, Mindelsee"
+Salix_Galpar,Ramfjorden,Ramfjorden
+Salix_Galpar,"Ramsau, Silberklamm","Ramsau, Silberklamm"
+Salix_Galpar,"Rappottenstein, Edmühle","Rappottenstein, Edmühle"
+Salix_Galpar,"Rappottenstein, Edmühle, (Kamputer)","Rappottenstein, Edmühle, (Kamputer)"
+Salix_Galpar,Rastenfeld,Rastenfeld
+Salix_Galpar,Raudone,Raudone
+Salix_Galpar,Rheinau,Rheinau
+Salix_Galpar,Rheinau (Jungwuchs),Rheinau (Jungwuchs)
+Salix_Galpar,Ried / Oberinntal,Ried / Oberinntal
+Salix_Galpar,Ritterhude,Ritterhude
+Salix_Galpar,"Riu Malliu, bei Cagliari","Riu Malliu, bei Cagliari"
+Salix_Galpar,"Riu di Pula, bei Cagliari","Riu di Pula, bei Cagliari"
+Salix_Galpar,"Rofan Gebirge, Erfurter Hütte","Rofan Gebirge, Erfurter Hütte"
+Salix_Galpar,Rogerfelde,Rogerfelde
+Salix_Galpar,"Rondane Nationalpark, Solvang","Rondane Nationalpark, Solvang"
+Salix_Galpar,Röldal,Röldal
+Salix_Galpar,Röros,Röros
+Salix_Galpar,"Rügen, Bergen / Kaiseritz","Rügen, Bergen / Kaiseritz"
+Salix_Galpar,"Rügen, Bergen / Nonnenweiher","Rügen, Bergen / Nonnenweiher"
+Salix_Galpar,"Rügen, Dolgemost","Rügen, Dolgemost"
+Salix_Galpar,"Rügen, Glowitz","Rügen, Glowitz"
+Salix_Galpar,"Rügen, Kiekut","Rügen, Kiekut"
+Salix_Galpar,"Rügen, Neuensien","Rügen, Neuensien"
+Salix_Galpar,"Rügen, Neukamp","Rügen, Neukamp"
+Salix_Galpar,"Rügen, Stedar","Rügen, Stedar"
+Salix_Galpar,"Rügen, Zittvitz","Rügen, Zittvitz"
+Salix_Galpar,"S.-Varanger, Ferdesmyra","S.-Varanger, Ferdesmyra"
+Salix_Galpar,"S.-Varanger, Nyelv","S.-Varanger, Nyelv"
+Salix_Galpar,"S.-Varanger, Nyrud","S.-Varanger, Nyrud"
+Salix_Galpar,"S.-Varanger, Storskog","S.-Varanger, Storskog"
+Salix_Galpar,"S.-Varanger, Svanvik","S.-Varanger, Svanvik"
+Salix_Galpar,"S.-Varanger, Vaggatem","S.-Varanger, Vaggatem"
+Salix_Galpar,"S.-Varanger, Vaggatem, Elentj.","S.-Varanger, Vaggatem, Elentj."
+Salix_Galpar,"S.-Varanger, Vaggatem, Gjökasen","S.-Varanger, Vaggatem, Gjökasen"
+Salix_Galpar,"Saastal, Mattmark","Saastal, Mattmark"
+Salix_Galpar,"Schladming, Untertal","Schladming, Untertal"
+Salix_Galpar,"Schladming, Untertal, Riesachfälle","Schladming, Untertal, Riesachfälle"
+Salix_Galpar,Schrems-Pürbach,Schrems-Pürbach
+Salix_Galpar,Schremser Moor,Schremser Moor
+Salix_Galpar,"Schwarzwald, Altglashütten","Schwarzwald, Altglashütten"
+Salix_Galpar,"Schwarzwald, Feldberg","Schwarzwald, Feldberg"
+Salix_Galpar,"Schwarzwald, Schluchsee","Schwarzwald, Schluchsee"
+Salix_Galpar,"Schwarzwald, Todtnau","Schwarzwald, Todtnau"
+Salix_Galpar,"Schönfeld, Dr. Josef Mehrlhütte","Schönfeld, Dr. Josef Mehrlhütte"
+Salix_Galpar,Seljestad bei Odda,Seljestad bei Odda
+Salix_Galpar,Siluva,Siluva
+Salix_Galpar,Skaerbaek,Skaerbaek
+Salix_Galpar,Skagen,Skagen
+Salix_Galpar,Skjelingen,Skjelingen
+Salix_Galpar,Skjölden,Skjölden
+Salix_Galpar,Skogan,Skogan
+Salix_Galpar,Skoganvatnet,Skoganvatnet
+Salix_Galpar,Skutevik,Skutevik
+Salix_Galpar,Spytkowo,Spytkowo
+Salix_Galpar,St. Peter-Ording,St. Peter-Ording
+Salix_Galpar,St. Ulrichs,St. Ulrichs
+Salix_Galpar,Steinamoen,Steinamoen
+Salix_Galpar,Steinkjer,Steinkjer
+Salix_Galpar,Stendorf,Stendorf
+Salix_Galpar,Stiklestad,Stiklestad
+Salix_Galpar,Store Bjornvatn,Store Bjornvatn
+Salix_Galpar,Storuman,Storuman
+Salix_Galpar,Sudargas,Sudargas
+Salix_Galpar,"Sulztal, Gries","Sulztal, Gries"
+Salix_Galpar,"Sunnylvsfjorden nr Royr, Stranda","Sunnylvsfjorden nr Royr, Stranda"
+Salix_Galpar,Sustenpaß,Sustenpaß
+Salix_Galpar,Süder-Friedrichs-Koog,Süder-Friedrichs-Koog
+Salix_Galpar,Taernaby / Tjamerev.,Taernaby / Tjamerev.
+Salix_Galpar,"Tauernpaß, Tweng","Tauernpaß, Tweng"
+Salix_Galpar,"Tauernpaß, Untertauern II","Tauernpaß, Untertauern II"
+Salix_Galpar,"Taunus, Dorfweil","Taunus, Dorfweil"
+Salix_Galpar,"Taunus, Hunoldstal","Taunus, Hunoldstal"
+Salix_Galpar,"Taunus, Oberreiffenberg","Taunus, Oberreiffenberg"
+Salix_Galpar,"Taunus, Usingen","Taunus, Usingen"
+Salix_Galpar,"Taunus, Waldems-Esch","Taunus, Waldems-Esch"
+Salix_Galpar,"Taunus, Waldems-Reichenbach","Taunus, Waldems-Reichenbach"
+Salix_Galpar,Tauplitzalm,Tauplitzalm
+Salix_Galpar,"Tennholmfjorden, Gimstad","Tennholmfjorden, Gimstad"
+Salix_Galpar,Tondern,Tondern
+Salix_Galpar,"Torne Träsk, Abisko","Torne Träsk, Abisko"
+Salix_Galpar,Torun,Torun
+Salix_Galpar,Traismauer an der Donau,Traismauer an der Donau
+Salix_Galpar,"Tretten, Nordbu nr. Ringebu","Tretten, Nordbu nr. Ringebu"
+Salix_Galpar,Truden,Truden
+Salix_Galpar,"Tyssedal, Ringedalsvatn","Tyssedal, Ringedalsvatn"
+Salix_Galpar,"Urdenbach, Urdenbacher Kämpe","Urdenbach, Urdenbacher Kämpe"
+Salix_Galpar,"Usedom, Görmitz","Usedom, Görmitz"
+Salix_Galpar,"Usedom, Trassenheide","Usedom, Trassenheide"
+Salix_Galpar,"Usedom, Zempin, Lüttendorf","Usedom, Zempin, Lüttendorf"
+Salix_Galpar,"Usedom, Ziemitz","Usedom, Ziemitz"
+Salix_Galpar,"Val Divedro, Domodossola","Val Divedro, Domodossola"
+Salix_Galpar,"Val Vermiglio, Pellizano","Val Vermiglio, Pellizano"
+Salix_Galpar,"Val di Egro, Mt. Tremalzo I","Val di Egro, Mt. Tremalzo I"
+Salix_Galpar,"Val di Egro, Mt. Tremalzo II","Val di Egro, Mt. Tremalzo II"
+Salix_Galpar,Vejersstrand,Vejersstrand
+Salix_Galpar,Vernagt-Stausee,Vernagt-Stausee
+Salix_Galpar,Vikafjell bei Viksöyri,Vikafjell bei Viksöyri
+Salix_Galpar,Vikafjell bei Viksöyri II,Vikafjell bei Viksöyri II
+Salix_Galpar,"Vogelsberg, Hoherodskopf","Vogelsberg, Hoherodskopf"
+Salix_Galpar,Walcz,Walcz
+Salix_Galpar,Waldreichs,Waldreichs
+Salix_Galpar,Waldverchs,Waldverchs
+Salix_Galpar,Weinfelden / Thur,Weinfelden / Thur
+Salix_Galpar,Weißenbach,Weißenbach
+Salix_Galpar,"Wüstensachsen, NWR Stirnberg","Wüstensachsen, NWR Stirnberg"
+Salix_Galpar,"Zederhaustal, Oberweißburg","Zederhaustal, Oberweißburg"
+Salix_Galpar,"Zillertal, Hintertux/ Weitental","Zillertal, Hintertux/ Weitental"
+Salix_Galpar,"Zillertal, Lanersbach","Zillertal, Lanersbach"
+Salix_Galpar,"Zillertal, Lanersbach/ Geiselalm","Zillertal, Lanersbach/ Geiselalm"
+Salix_Galpar,"Zillertal, Stumm/ Märzengrund","Zillertal, Stumm/ Märzengrund"
+Salix_Galpar,Zillis,Zillis
+Salix_Galpar,Zwettl,Zwettl
+Salix_Galpar,nr. Grabnik,nr. Grabnik
+Salix_Galpar,nr. Rociskiai,nr. Rociskiai
+Salix_Galpar,Östersund,Östersund
+Salix_Galpar,"Ötztal, Hochgurgl","Ötztal, Hochgurgl"
+Salix_Galpar,"Ötztal, Obergurgl","Ötztal, Obergurgl"
+Salix_Galpar,"Ötztal, Obergurgl/ Bruggboden","Ötztal, Obergurgl/ Bruggboden"
+Salix_Galpar,"Ötztal, Obergurgl/ Gaisbergf.","Ötztal, Obergurgl/ Gaisbergf."
+Salix_Galpar,"Ötztal, Sölden/ Rechenau","Ötztal, Sölden/ Rechenau"
+Salix_Galpar,"Ötztal, Sölden/ Windache","Ötztal, Sölden/ Windache"
+Salix_Galpar,"Ötztal, Timmelsjoch","Ötztal, Timmelsjoch"
+Salix_Galpar,"Ötztal, Vent/ Am Spiegel","Ötztal, Vent/ Am Spiegel"
+Salix_Galpar,"Ötztal, Vent/ Gample","Ötztal, Vent/ Gample"
+Salix_Galpar,"Ötztal, Vent/ Rofental","Ötztal, Vent/ Rofental"
+Salix_Galpar,"Ötztal, Zwieselstein","Ötztal, Zwieselstein"
+Gottin_HP,1,1
+Gottin_HP,10,10
+Gottin_HP,11,11
+Gottin_HP,12,12
+Gottin_HP,13,13
+Gottin_HP,14,14
+Gottin_HP,15,15
+Gottin_HP,16,16
+Gottin_HP,17,17
+Gottin_HP,18,18
+Gottin_HP,19,19
+Gottin_HP,2,2
+Gottin_HP,20,20
+Gottin_HP,21,21
+Gottin_HP,22,22
+Gottin_HP,23,23
+Gottin_HP,24,24
+Gottin_HP,25,25
+Gottin_HP,26,26
+Gottin_HP,27,27
+Gottin_HP,28,28
+Gottin_HP,29,29
+Gottin_HP,3,3
+Gottin_HP,30,30
+Gottin_HP,31,31
+Gottin_HP,32,32
+Gottin_HP,4,4
+Gottin_HP,5,5
+Gottin_HP,6,6
+Gottin_HP,7,7
+Gottin_HP,8,8
+Gottin_HP,9,9
+Gottin_PP,1,1
+Gottin_PP,10,10
+Gottin_PP,11,11
+Gottin_PP,12,12
+Gottin_PP,13,13
+Gottin_PP,14,14
+Gottin_PP,15,15
+Gottin_PP,16,16
+Gottin_PP,17,17
+Gottin_PP,18,18
+Gottin_PP,19,19
+Gottin_PP,2,2
+Gottin_PP,20,20
+Gottin_PP,21,21
+Gottin_PP,22,22
+Gottin_PP,23,23
+Gottin_PP,24,24
+Gottin_PP,25,25
+Gottin_PP,26,26
+Gottin_PP,27,27
+Gottin_PP,28,28
+Gottin_PP,29,29
+Gottin_PP,3,3
+Gottin_PP,30,30
+Gottin_PP,31,31
+Gottin_PP,32,32
+Gottin_PP,4,4
+Gottin_PP,5,5
+Gottin_PP,6,6
+Gottin_PP,7,7
+Gottin_PP,8,8
+Gottin_PP,9,9
+Garraf_HP,plot1,plot1
+Garraf_HP,plot10,plot10
+Garraf_HP,plot11,plot11
+Garraf_HP,plot12,plot12
+Garraf_HP,plot13,plot13
+Garraf_HP,plot14,plot14
+Garraf_HP,plot15,plot15
+Garraf_HP,plot16,plot16
+Garraf_HP,plot17,plot17
+Garraf_HP,plot18,plot18
+Garraf_HP,plot19,plot19
+Garraf_HP,plot2,plot2
+Garraf_HP,plot20,plot20
+Garraf_HP,plot21,plot21
+Garraf_HP,plot22,plot22
+Garraf_HP,plot23,plot23
+Garraf_HP,plot24,plot24
+Garraf_HP,plot25,plot25
+Garraf_HP,plot3,plot3
+Garraf_HP,plot4,plot4
+Garraf_HP,plot5,plot5
+Garraf_HP,plot6,plot6
+Garraf_HP,plot7,plot7
+Garraf_HP,plot8,plot8
+Garraf_HP,plot9,plot9
+Garraf_PP,plot1,plot1
+Garraf_PP,plot10,plot10
+Garraf_PP,plot11,plot11
+Garraf_PP,plot12,plot12
+Garraf_PP,plot13,plot13
+Garraf_PP,plot14,plot14
+Garraf_PP,plot15,plot15
+Garraf_PP,plot16,plot16
+Garraf_PP,plot17,plot17
+Garraf_PP,plot18,plot18
+Garraf_PP,plot19,plot19
+Garraf_PP,plot2,plot2
+Garraf_PP,plot20,plot20
+Garraf_PP,plot21,plot21
+Garraf_PP,plot22,plot22
+Garraf_PP,plot23,plot23
+Garraf_PP,plot24,plot24
+Garraf_PP,plot25,plot25
+Garraf_PP,plot26,plot26
+Garraf_PP,plot27,plot27
+Garraf_PP,plot28,plot28
+Garraf_PP,plot29,plot29
+Garraf_PP,plot3,plot3
+Garraf_PP,plot30,plot30
+Garraf_PP,plot31,plot31
+Garraf_PP,plot32,plot32
+Garraf_PP,plot33,plot33
+Garraf_PP,plot34,plot34
+Garraf_PP,plot35,plot35
+Garraf_PP,plot36,plot36
+Garraf_PP,plot37,plot37
+Garraf_PP,plot38,plot38
+Garraf_PP,plot39,plot39
+Garraf_PP,plot4,plot4
+Garraf_PP,plot40,plot40
+Garraf_PP,plot5,plot5
+Garraf_PP,plot6,plot6
+Garraf_PP,plot7,plot7
+Garraf_PP,plot8,plot8
+Garraf_PP,plot9,plot9
+Garraf_PP2,P1,P1
+Garraf_PP2,P10,P10
+Garraf_PP2,P11,P11
+Garraf_PP2,P12,P12
+Garraf_PP2,P13,P13
+Garraf_PP2,P14,P14
+Garraf_PP2,P15,P15
+Garraf_PP2,P16,P16
+Garraf_PP2,P17,P17
+Garraf_PP2,P18,P18
+Garraf_PP2,P19,P19
+Garraf_PP2,P2,P2
+Garraf_PP2,P20,P20
+Garraf_PP2,P21,P21
+Garraf_PP2,P3,P3
+Garraf_PP2,P4,P4
+Garraf_PP2,P5,P5
+Garraf_PP2,P6,P6
+Garraf_PP2,P7,P7
+Garraf_PP2,P8,P8
+Garraf_PP2,P9,P9
+Olot,plot111,plot111
+Olot,plot121,plot121
+Olot,plot131,plot131
+Olot,plot141,plot141
+Olot,plot211,plot211
+Olot,plot221,plot221
+Olot,plot231,plot231
+Olot,plot241,plot241
+Olot,plot341,plot341
+Olot,plot411,plot411
+Olot,plot421,plot421
+Olot,plot431,plot431
+Olot,plot441,plot441
+Olot,plotF121,plotF121
+Montseny,cc1,cc1
+Montseny,cc2,cc2
+Montseny,cc3,cc3
+Montseny,cc4,cc4
+Montseny,cc5,cc5
+Montseny,cc6,cc6
+Montseny,cc7,cc7
+Montseny,cc8,cc8
+Montseny,cc9,cc9
+Montseny,ct1,ct1
+Montseny,ct2,ct2
+Montseny,ct3,ct3
+Montseny,ct4,ct4
+Montseny,ct5,ct5
+Montseny,ct6,ct6
+Montseny,ct7,ct7
+Montseny,ct8,ct8
+Montseny,ct9,ct9

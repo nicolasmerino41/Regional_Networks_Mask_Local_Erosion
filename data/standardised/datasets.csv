@@ -1,0 +1,11 @@
+dataset,system,consumer_guild,resource_guild,region,n_sites,n_consumers,n_resources,n_links,raw_files
+Quercus,host–parasitoid,parasitoid,host,Finland,22,56,29,133,Quercus/
+Nahuel,plant–pollinator,pollinator,plant,Argentina,8,89,14,163,Nahuel/
+Salix_Galpar,host–parasitoid,parasitoid,host,Europe,341,126,96,939,Salix/Salix_webs.csv
+Gottin_HP,host–parasitoid,parasitoid,host,Germany,32,21,58,110,Gottin/host_para_all_interactions.csv
+Gottin_PP,plant–pollinator,pollinator,plant,Germany,32,138,101,781,Gottin/plant_poll_all_interactions.csv
+Garraf_HP,host–parasitoid,parasitoid,host,Spain,25,26,42,73,Garraf-Montseny-Olot/garraf-hp.xlsx
+Garraf_PP,plant–pollinator,pollinator,plant,Spain,40,170,24,325,Garraf-Montseny-Olot/garraf-pp.xlsx
+Garraf_PP2,plant–pollinator,pollinator,plant,Spain,21,141,42,967,Garraf-Montseny-Olot/garraf-pp-2.xlsx
+Olot,host–parasitoid,parasitoid,host,Spain,14,20,33,82,Garraf-Montseny-Olot/olot.xlsx
+Montseny,plant–pollinator,pollinator,plant,Spain,18,194,50,707,Garraf-Montseny-Olot/montseny.xlsx

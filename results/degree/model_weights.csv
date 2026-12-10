@@ -1,0 +1,121 @@
+dataset,removal,model,mean_AIC_weight,replicate_win_fraction
+Quercus,0.0,Power law,0.04686384148896928,0.0
+Quercus,0.0,Truncated power law,0.3724225388760289,0.0
+Quercus,0.0,Log-normal,0.17835466219481091,0.0
+Quercus,0.0,Exponential,0.402358957440191,1.0
+Quercus,0.4,Power law,0.0878517053467473,0.0
+Quercus,0.4,Truncated power law,0.31836856429047417,0.32
+Quercus,0.4,Log-normal,0.1721338582614222,0.0
+Quercus,0.4,Exponential,0.4216458721013563,0.68
+Quercus,0.8,Power law,0.09813355569731563,0.08
+Quercus,0.8,Truncated power law,0.22004519006159676,0.01
+Quercus,0.8,Log-normal,0.17801802038324602,0.0
+Quercus,0.8,Exponential,0.5038032338578416,0.91
+Nahuel,0.0,Power law,0.21391989183998072,0.0
+Nahuel,0.0,Truncated power law,0.3873056217578851,1.0
+Nahuel,0.0,Log-normal,0.30378700439365625,0.0
+Nahuel,0.0,Exponential,0.09498748200847788,0.0
+Nahuel,0.4,Power law,0.17524205496817694,0.09
+Nahuel,0.4,Truncated power law,0.31063426916998543,0.58
+Nahuel,0.4,Log-normal,0.2632373901564692,0.07
+Nahuel,0.4,Exponential,0.25088628570536853,0.26
+Nahuel,0.8,Power law,0.14947064882166294,0.26
+Nahuel,0.8,Truncated power law,0.21860534678413376,0.0
+Nahuel,0.8,Log-normal,0.2002220113045365,0.0
+Nahuel,0.8,Exponential,0.43170199308966667,0.74
+Salix_Galpar,0.0,Power law,0.44290215995766347,1.0
+Salix_Galpar,0.0,Truncated power law,0.31241953471482176,0.0
+Salix_Galpar,0.0,Log-normal,0.24467830532751483,0.0
+Salix_Galpar,0.0,Exponential,4.421320322785517e-19,0.0
+Salix_Galpar,0.4,Power law,0.39621436156288714,0.62
+Salix_Galpar,0.4,Truncated power law,0.3455219762388338,0.32
+Salix_Galpar,0.4,Log-normal,0.2582636621851891,0.06
+Salix_Galpar,0.4,Exponential,1.3089693342350915e-11,0.0
+Salix_Galpar,0.8,Power law,0.3054576125150886,0.25
+Salix_Galpar,0.8,Truncated power law,0.43582862005870376,0.73
+Salix_Galpar,0.8,Log-normal,0.2586478142087756,0.02
+Salix_Galpar,0.8,Exponential,6.595321743205645e-5,0.0
+Gottin_HP,0.0,Power law,0.5576500163875965,1.0
+Gottin_HP,0.0,Truncated power law,0.21860450141662038,0.0
+Gottin_HP,0.0,Log-normal,0.20514797639791613,0.0
+Gottin_HP,0.0,Exponential,0.01859750579786694,0.0
+Gottin_HP,0.4,Power law,0.4420469342242441,0.98
+Gottin_HP,0.4,Truncated power law,0.24427442460749113,0.0
+Gottin_HP,0.4,Log-normal,0.20319487465680816,0.0
+Gottin_HP,0.4,Exponential,0.11048376651145667,0.02
+Gottin_HP,0.8,Power law,0.2601668190132941,0.41
+Gottin_HP,0.8,Truncated power law,0.21031639065313876,0.0
+Gottin_HP,0.8,Log-normal,0.1955642605249043,0.02
+Gottin_HP,0.8,Exponential,0.3339525298086629,0.57
+Gottin_PP,0.0,Power law,0.03113252535874538,0.0
+Gottin_PP,0.0,Truncated power law,0.6851167835544902,1.0
+Gottin_PP,0.0,Log-normal,0.2837506910862247,0.0
+Gottin_PP,0.0,Exponential,5.396057935037773e-13,0.0
+Gottin_PP,0.4,Power law,0.04653587862602535,0.0
+Gottin_PP,0.4,Truncated power law,0.6653280115897704,1.0
+Gottin_PP,0.4,Log-normal,0.2881360932893766,0.0
+Gottin_PP,0.4,Exponential,1.6494827472755125e-8,0.0
+Gottin_PP,0.8,Power law,0.10417422731655225,0.03
+Gottin_PP,0.8,Truncated power law,0.5586662213132711,0.9
+Gottin_PP,0.8,Log-normal,0.33066486426781,0.07
+Gottin_PP,0.8,Exponential,0.006494687102366705,0.0
+Garraf_HP,0.0,Power law,0.4123447607119316,1.0
+Garraf_HP,0.0,Truncated power law,0.25013292154348377,0.0
+Garraf_HP,0.0,Log-normal,0.21857892450840524,0.0
+Garraf_HP,0.0,Exponential,0.11894339323617942,0.0
+Garraf_HP,0.4,Power law,0.26899764917986796,0.38
+Garraf_HP,0.4,Truncated power law,0.22244184626385405,0.0
+Garraf_HP,0.4,Log-normal,0.18507621632385407,0.0
+Garraf_HP,0.4,Exponential,0.3234842882324239,0.62
+Garraf_HP,0.8,Power law,0.18521786357350054,0.16
+Garraf_HP,0.8,Truncated power law,0.18220867177936229,0.0
+Garraf_HP,0.8,Log-normal,0.19210946216446362,0.04
+Garraf_HP,0.8,Exponential,0.44046400248267337,0.8
+Garraf_PP,0.0,Power law,0.02587348605051734,0.0
+Garraf_PP,0.0,Truncated power law,0.7010656935217623,1.0
+Garraf_PP,0.0,Log-normal,0.26944255595678757,0.0
+Garraf_PP,0.0,Exponential,0.0036182644709327476,0.0
+Garraf_PP,0.4,Power law,0.042329822277311004,0.0
+Garraf_PP,0.4,Truncated power law,0.5451048061204428,0.96
+Garraf_PP,0.4,Log-normal,0.2840291134862803,0.01
+Garraf_PP,0.4,Exponential,0.12853625811596595,0.03
+Garraf_PP,0.8,Power law,0.08303621695939156,0.08
+Garraf_PP,0.8,Truncated power law,0.2570043321833349,0.13
+Garraf_PP,0.8,Log-normal,0.1994416188352216,0.02
+Garraf_PP,0.8,Exponential,0.4605178320220521,0.77
+Garraf_PP2,0.0,Power law,0.003277667869343578,0.0
+Garraf_PP2,0.0,Truncated power law,0.6849259853265568,1.0
+Garraf_PP2,0.0,Log-normal,0.3076125183555202,0.0
+Garraf_PP2,0.0,Exponential,0.004183828448579324,0.0
+Garraf_PP2,0.4,Power law,0.0016623028686087054,0.0
+Garraf_PP2,0.4,Truncated power law,0.721903640066814,1.0
+Garraf_PP2,0.4,Log-normal,0.17669264125195258,0.0
+Garraf_PP2,0.4,Exponential,0.09974141581262491,0.0
+Garraf_PP2,0.8,Power law,5.357566920392967e-5,0.0
+Garraf_PP2,0.8,Truncated power law,0.3053893802544934,0.05
+Garraf_PP2,0.8,Log-normal,0.03822278087215472,0.0
+Garraf_PP2,0.8,Exponential,0.6563342632041479,0.95
+Olot,0.0,Power law,0.23990767534692853,0.0
+Olot,0.0,Truncated power law,0.16576267087876503,0.0
+Olot,0.0,Log-normal,0.38507933893928886,1.0
+Olot,0.0,Exponential,0.2092503148350177,0.0
+Olot,0.4,Power law,0.27703457024942607,0.42
+Olot,0.4,Truncated power law,0.18704647489439563,0.0
+Olot,0.4,Log-normal,0.29838380847136703,0.33
+Olot,0.4,Exponential,0.23753514638481144,0.25
+Olot,0.8,Power law,0.18128728271745265,0.18
+Olot,0.8,Truncated power law,0.18928765330304478,0.0
+Olot,0.8,Log-normal,0.22003150485321987,0.0
+Olot,0.8,Exponential,0.40939355912628267,0.82
+Montseny,0.0,Power law,8.816228001400413e-7,0.0
+Montseny,0.0,Truncated power law,0.7920968953119606,1.0
+Montseny,0.0,Log-normal,0.20713814016459184,0.0
+Montseny,0.0,Exponential,0.0007640829006474105,0.0
+Montseny,0.4,Power law,1.715605888737785e-5,0.0
+Montseny,0.4,Truncated power law,0.6376839166202698,0.9
+Montseny,0.4,Log-normal,0.2838349856457915,0.08
+Montseny,0.4,Exponential,0.0784639416750514,0.02
+Montseny,0.8,Power law,0.004992045370233644,0.0
+Montseny,0.8,Truncated power law,0.3858720462268446,0.39
+Montseny,0.8,Log-normal,0.2665249205418223,0.09
+Montseny,0.8,Exponential,0.34261098786109945,0.52
