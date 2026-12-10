@@ -10,8 +10,7 @@ multi-site plant–pollinator and host–parasitoid datasets, the analyses measu
 regional–local gap under random site removal and trace it to how unevenly interactions are
 supported across sites.
 
-> **Before release:** add the article citation, and remove `_verify/` (temporary checks against
-> the earlier analysis code).
+> **Before release:** add the article citation.
 
 ## Quick start
 
