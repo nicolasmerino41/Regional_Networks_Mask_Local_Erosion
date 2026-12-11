@@ -70,39 +70,10 @@ run_all.jl        runs everything in order
 
 Each script starts with a header describing its method and every output file.
 
-## Figures and tables
-
-| Output | Content | Data from |
-|---|---|---|
-| `Figure1.png` | Conceptual retention of species, regional links and local support | `results/retention/curves.csv` (equal-dataset means; curvature exaggerated for display) |
-| `Figure2.png` | A retention curves; B distribution of K; C support classes; D mean gap | `results/retention/` |
-| `Figure3.png` | A skewness cartoon; B skewness of occupancy, co-occurrence and K; C–D known-link null | `results/skewness/`, `results/known_link_null/summary.csv` |
-| `Figure4.png` | A Garraf PP2 consumer degree CCDF; B partners lost; C composition of still-connected species | `results/degree/ccdf_garraf_pp2.csv`, `results/species/` |
-| `FigureS1.png` | Mean local support vs number of regional partners | `results/species/support_vs_degree.csv` |
-| `FigureS2.png` | Selected degree-distribution family at 0, 40, 80% removal | `results/degree/summary_proportions.csv` |
-| `TableS_reference.png` | Selected family, parameters and KS test per dataset and removal level | `results/degree/selected.csv` |
-| `TableS_AIC.png` | AIC of all four families per dataset and removal level | `results/degree/fits.csv` |
-
 ## Numbers in the text
 
 Every number quoted in the main text is recomputed in `results/reported_numbers.csv`, and every
 number in Appendix 1 in `results/appendix1/reported_numbers.csv`, each with the file it comes from.
-
-## Methods in brief
-
-- **Local support (K)** of a regional link: number of sites where the interaction was recorded.
-  **Co-occurrence (n)**: number of sites where both species were recorded.
-- **Retention under site removal** is computed exactly. A link with support K survives the random
-  removal of m of N sites with probability 1 − C(m, K)/C(N, K); local support declines as 1 − m/N.
-  The **gap** is regional minus local retention, averaged over m = 0…⌊0.8N⌋.
-- **Known-link null model** (`src/known_link_null.jl`): the observed total support M is
-  redistributed among the observed links, each link receiving between 1 and n sites, uniformly over
-  all such allocations (exact conditional sampler; 5,000 draws per dataset).
-- **Species-level and degree analyses** use 100 random removal orders per dataset
-  (`results/removal/removal_orders.csv`). Degree distributions are fitted by maximum likelihood to
-  four families and compared by AIC weights, with parametric-bootstrap KS tests
-  (`src/degree_families.jl`).
-- **Appendix 1** models are described in `src/support_models.jl` and the script headers.
 
 ## Licence
 
