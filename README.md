@@ -1,115 +1,109 @@
-# Regional networks mask local erosion
+# Regional Networks Mask Local Erosion 🕸️🗺️🐝
 
-Code and data to reproduce every result, figure and table of the article by
-Nicolàs Merino, Miguel B. Araújo and Núria Galiana.
+<!-- Before release: add the paper link and journal, and a Zenodo DOI badge once archived. -->
+[![Paper](https://img.shields.io/badge/Paper-In_preparation-lightgrey)](link_to_paper)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Julia](https://img.shields.io/badge/Julia-1.12-9558B2.svg)](https://julialang.org)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22704967.svg)](https://doi.org/10.5281/zenodo.22704967)
 
-Regional interaction networks pool interactions recorded across many sites. An interaction stays
-in the regional network as long as it is recorded at least at one remaining site, so regional
-networks can look intact while the local interactions that make them up are being lost. Using ten
-multi-site plant–pollinator and host–parasitoid datasets, the analyses measure this
-regional–local gap under random site removal and trace it to how unevenly interactions are
-supported across sites.
+Official repository for the paper:
+> **"Regional networks mask the local erosion of interactions under area loss"**  
+> *Nicolàs Merino, Miguel B. Araújo, Núria Galiana*  
+> Journal 2027
 
-> **Before release:** add the article citation.
+## 📌 Overview
 
-## Quick start
+This repository contains all the Julia code and data needed to reproduce the analyses, figures and tables of the article *Regional networks mask the local erosion of interactions under area loss*. Using ten multi-site plant–pollinator and host–parasitoid datasets, it measures the gap between regional and local interaction loss under random site removal, compares the observed local support of interactions with a null model built on co-occurrence, follows how species of different degree fare as sites are lost, and runs the co-occurrence models of Appendix 1.
 
-Requires Julia 1.12 (developed with 1.12.5). All package versions are pinned in `Manifest.toml`.
+## 📓 Instructions
 
-```
-julia --project=. -e "using Pkg; Pkg.instantiate()"
+We want this repository to be as easy to use and transparent as possible. Everything runs straight after cloning, as long as you set up the environment (see ⚙️ Installation), and a single script reproduces the whole article:
+
+```bash
 julia --project=. run_all.jl
 ```
 
-`run_all.jl` runs each step below in order, in its own Julia process, and stops at the first error.
-A full run takes about 8 minutes on a desktop computer (the longest steps, about a minute each,
-are the known-link null, the degree-distribution fits, the Appendix 1 total-support analysis and
-the figures); per-step times are written to `results/run_all_log.csv`. To run only some steps, pass
-part of their path, e.g. `julia --project=. run_all.jl appendix1` or `... run_all.jl figures`.
-Every step can also be run on its own (`julia --project=. analysis/02_retention.jl`), provided the
-steps it reads from have been run.
+`run_all.jl` runs every step in order. All randomness uses fixed seeds, so every run gives identical results.
 
-All randomness uses fixed seeds, so reruns give identical results. All paths are relative to the
-repository root.
+The code is modular, so each part is easy to find. Shared functions live in `src/`: for instance, how the raw files are read is in `read_raw.jl`, the null model is in `known_link_null.jl`, and the degree-distribution fits are in `degree_families.jl`. Each analysis script in `analysis/` does one job, writes its outputs to its own folder in `results/`, and starts with a short header explaining what it does.
 
-## Layout
+Every number quoted in the main text is recomputed in `results/reported_numbers.csv`, and every number in Appendix 1 in `results/appendix1/reported_numbers.csv`, each with the file it comes from.
 
+The `data` folder holds the original files of the ten datasets, unchanged. `data/README.md` explains where each dataset comes from, how each raw file is read, and how a few inconsistencies in the original files are handled.
+
+## ➡️ Running order
+
+The scripts are numbered in the order they run. The only dependencies are:
+
+1. `analysis/00_standardise.jl` builds the tables in `data/standardised/` that every other script reads.
+2. `analysis/01_networks.jl` builds the networks used by everything after it.
+3. `analysis/06_species_level.jl` and `analysis/07_degree_distributions.jl` use the removal orders from `analysis/05_removal_orders.jl`.
+4. The `reported_numbers` scripts and `figures/build_figures.jl` read the results of the earlier steps.
+
+All outputs are already supplied in the repository, so you can also run any single step directly.
+
+## 🗂️ Repository structure
+
+```text
+Regional_Networks_Mask_Local_Erosion/
+├── data/
+│   ├── raw/                    # Original files of the ten datasets
+│   ├── standardised/           # Tidy tables used by every analysis
+│   ├── synonyms.csv            # Spelling variants merged into one species
+│   ├── checksums.csv
+│   └── README.md               # Sources and how each file is read
+├── src/
+│   ├── RegionalNetworks.jl     # Loads all shared functions
+│   ├── read_raw.jl
+│   ├── networks.jl
+│   ├── known_link_null.jl
+│   ├── degree_families.jl
+│   └── support_models.jl
+├── analysis/
+│   ├── 00_standardise.jl
+│   ├── 01_networks.jl
+│   ├── 02_retention.jl         # Regional–local gap (Fig. 2)
+│   ├── 03_skewness.jl          # Occupancy, co-occurrence and support (Fig. 3B)
+│   ├── 04_known_link_null.jl   # Null model (Fig. 3C–D)
+│   ├── 05_removal_orders.jl
+│   ├── 06_species_level.jl     # Generalists vs specialists (Fig. 4B–C, Fig. S1)
+│   ├── 07_degree_distributions.jl  # Degree families (Fig. 4A, Fig. S2, SI tables)
+│   ├── 08_reported_numbers.jl
+│   └── appendix1/              # Co-occurrence models of Appendix 1
+├── figures/
+│   ├── build_figures.jl        # Builds every figure and SI table
+│   └── output/
+├── results/                    # All outputs as CSV
+├── run_all.jl                  # THIS IS THE ONLY SCRIPT YOU HAVE TO RUN
+├── Manifest.toml
+├── Project.toml
+├── LICENSE
+└── README.md
 ```
-data/
-  raw/            original files of the ten datasets, unchanged (SHA-256 in data/checksums.csv)
-  standardised/   five long tables used by every analysis (built by analysis/00_standardise.jl)
-  README.md       sources, schema, and how each raw file is read
-src/              shared code (module RegionalNetworks)
-analysis/         numbered analysis scripts; each writes to results/<topic>/
-analysis/appendix1/   Appendix 1
-figures/          build_figures.jl → figures/output/
-results/          all outputs as CSV (created by the scripts)
-run_all.jl        runs everything in order
+
+## ⚙️ Installation (you must have Julia installed)
+
+To set up the environment and install all dependencies:
+
+```bash
+# Clone the repository
+git clone https://github.com/nicolasmerino41/Regional_Networks_Mask_Local_Erosion.git
+cd Regional_Networks_Mask_Local_Erosion
+
+# Install the exact package versions in Manifest.toml
+julia --project=. -e "using Pkg; Pkg.instantiate()"
+
+# Reproduce everything
+julia --project=. run_all.jl
 ```
 
-## Pipeline
+The code was developed with Julia 1.12.5.
 
-| Step | Reads | Writes | Used for |
-|---|---|---|---|
-| `analysis/00_standardise.jl` | `data/raw/` | `data/standardised/` | all analyses |
-| `analysis/01_networks.jl` | standardised tables | `results/networks/` | co-occurring pairs, local support K |
-| `analysis/02_retention.jl` | networks | `results/retention/` | Fig. 1, Fig. 2 |
-| `analysis/03_skewness.jl` | networks, occurrences | `results/skewness/` | Fig. 3B |
-| `analysis/04_known_link_null.jl` | networks | `results/known_link_null/` | Fig. 3C–D |
-| `analysis/05_removal_orders.jl` | sites | `results/removal/` | random removal orders for 06 and 07 |
-| `analysis/06_species_level.jl` | networks, removal orders | `results/species/` | Fig. 4B–C, Fig. S1 |
-| `analysis/07_degree_distributions.jl` | networks, removal orders | `results/degree/` | Fig. 4A, Fig. S2, SI tables |
-| `analysis/08_reported_numbers.jl` | all of the above | `results/reported_numbers.csv` | numbers quoted in the main text |
-| `analysis/appendix1/01_single_p.jl` | networks | `results/appendix1/single_p*.csv` | Appendix 1: single interaction probability |
-| `analysis/appendix1/02_pair_variable.jl` | networks | `results/appendix1/pair_variable.csv` | Appendix 1: beta-binomial and two-class models |
-| `analysis/appendix1/03_singleton_geometric.jl` | networks | `results/appendix1/singleton_geometric_*.csv` | Appendix 1: s, r fit and transfer |
-| `analysis/appendix1/04_total_support.jl` | networks | `results/appendix1/total_support*.csv` | Appendix 1: observed vs estimated total support |
-| `analysis/appendix1/05_support_families.jl` | networks | `results/appendix1/support_families.csv` | Appendix 1: distribution families of K |
-| `analysis/appendix1/06_reported_numbers.jl` | appendix1 results | `results/appendix1/reported_numbers.csv` | numbers quoted in Appendix 1 |
-| `figures/build_figures.jl` | results | `figures/output/` | all figures and SI tables |
+In case needed:
 
-Each script starts with a header describing its method and every output file.
+- See [Julia installation](https://julialang.org/downloads/)
+- See [Git installation](https://git-scm.com/install/)
 
-## Figures and tables
+## 📄 License
 
-| Output | Content | Data from |
-|---|---|---|
-| `Figure1.png` | Conceptual retention of species, regional links and local support | `results/retention/curves.csv` (equal-dataset means; curvature exaggerated for display) |
-| `Figure2.png` | A retention curves; B distribution of K; C support classes; D mean gap | `results/retention/` |
-| `Figure3.png` | A skewness cartoon; B skewness of occupancy, co-occurrence and K; C–D known-link null | `results/skewness/`, `results/known_link_null/summary.csv` |
-| `Figure4.png` | A Garraf PP2 consumer degree CCDF; B partners lost; C composition of still-connected species | `results/degree/ccdf_garraf_pp2.csv`, `results/species/` |
-| `FigureS1.png` | Mean local support vs number of regional partners | `results/species/support_vs_degree.csv` |
-| `FigureS2.png` | Selected degree-distribution family at 0, 40, 80% removal | `results/degree/summary_proportions.csv` |
-| `TableS_reference.png` | Selected family, parameters and KS test per dataset and removal level | `results/degree/selected.csv` |
-| `TableS_AIC.png` | AIC of all four families per dataset and removal level | `results/degree/fits.csv` |
-
-## Numbers in the text
-
-Every number quoted in the main text is recomputed in `results/reported_numbers.csv`, and every
-number in Appendix 1 in `results/appendix1/reported_numbers.csv`, each with the file it comes from.
-
-## Methods in brief
-
-- **Local support (K)** of a regional link: number of sites where the interaction was recorded.
-  **Co-occurrence (n)**: number of sites where both species were recorded.
-- **Retention under site removal** is computed exactly. A link with support K survives the random
-  removal of m of N sites with probability 1 − C(m, K)/C(N, K); local support declines as 1 − m/N.
-  The **gap** is regional minus local retention, averaged over m = 0…⌊0.8N⌋.
-- **Known-link null model** (`src/known_link_null.jl`): the observed total support M is
-  redistributed among the observed links, each link receiving between 1 and n sites, uniformly over
-  all such allocations (exact conditional sampler; 5,000 draws per dataset).
-- **Species-level and degree analyses** use 100 random removal orders per dataset
-  (`results/removal/removal_orders.csv`). Degree distributions are fitted by maximum likelihood to
-  four families and compared by AIC weights, with parametric-bootstrap KS tests
-  (`src/degree_families.jl`).
-- **Appendix 1** models are described in `src/support_models.jl` and the script headers.
-
-## Licence
-
-Code: MIT ([`LICENSE`](LICENSE)). Data: terms of the original publications, cited in
-[`data/README.md`](data/README.md).
-
-## Data
-
-See [`data/README.md`](data/README.md) for the sources, the standardised schema, how each raw file
-is read, and known issues in the original data.
+The code is released under the MIT License (see [`LICENSE`](LICENSE)). The data remain under the terms of their original publications, cited in [`data/README.md`](data/README.md).
