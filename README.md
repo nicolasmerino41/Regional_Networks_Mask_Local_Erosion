@@ -1,4 +1,4 @@
-# Regional Networks Mask Local Erosion 🕸️🗺️🐝
+# Regional Networks Mask Local Erosion 🌱🐝📉
 
 <!-- Before release: add the paper link and journal, and a Zenodo DOI badge once archived. -->
 [![Paper](https://img.shields.io/badge/Paper-In_preparation-lightgrey)](link_to_paper)
