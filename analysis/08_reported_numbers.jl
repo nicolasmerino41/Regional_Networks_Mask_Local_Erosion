@@ -17,6 +17,11 @@ r1(x) = @sprintf("%.1f", x); r0(x) = @sprintf("%.0f", x)
 g = load_result("retention", "gaps")
 report("Mean regional–local gap, smallest dataset (pp)", minimum(g.mean_gap), r1(minimum(g.mean_gap)), "retention/gaps.csv")
 report("Mean regional–local gap, largest dataset (pp)", maximum(g.mean_gap), r1(maximum(g.mean_gap)), "retention/gaps.csv")
+net = load_result("networks", "summary")
+gs = innerjoin(g[:, [:dataset, :mean_gap]], net[:, [:dataset, :singleton_percent]], on=:dataset)
+rg = cor(gs.mean_gap, gs.singleton_percent)
+report("Correlation across datasets of mean gap with % links recorded at one site (Pearson r)", rg,
+       @sprintf("%.2f", rg), "retention/gaps.csv, networks/summary.csv")
 
 # Fig. 3B: skewness transitions
 s = load_result("skewness", "skewness")
