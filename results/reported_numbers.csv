@@ -1,6 +1,7 @@
 statement,value,as_text,source
 "Mean regional–local gap, smallest dataset (pp)",9.043093892145523,9.0,retention/gaps.csv
 "Mean regional–local gap, largest dataset (pp)",18.655347458685505,18.7,retention/gaps.csv
+Correlation across datasets of mean gap with % links recorded at one site (Pearson r),-0.9928463101418021,-0.99,"retention/gaps.csv, networks/summary.csv"
 Datasets where co-occurrence is more skewed than occupancy,9.0,9,skewness/skewness.csv
 Datasets where local support is more skewed than co-occurrence,8.0,8,skewness/skewness.csv
 Datasets where skewness increases at both steps,7.0,7,skewness/skewness.csv
